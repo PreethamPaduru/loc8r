@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  /* background: linear-gradient(135deg, #e9e7ff, #f4f7fa 55%, #dff5f0); */
+  font-family: Arial, sans-serif;
+  /* text-align: center; */
+}
+
+h1 {
+  margin: 0;
+  color: #302b68;
+  font-size: 48px;
+}
+
+p {
+  margin-top: 12px;
+  color: #555b70;
+  font-size: 18px;
+}
+
+@media (max-width: 500px) {
+  h1 { font-size: 36px; }
+  p { font-size: 16px; }
+}
