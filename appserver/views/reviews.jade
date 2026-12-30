@@ -1,0 +1,14 @@
+extends layout
+
+block content
+  h1= heading
+  p See what visitors say about the atmosphere, service, and facilities at these local spots.
+  each place in locations
+    section
+      h2
+        a(href='/location/' + place.id)= place.name
+      p Average visitor rating: #{place.rating} out of 5 · #{place.reviews.length} review(s)
+      each review in place.reviews
+        blockquote
+          p= review.text
+          footer #{review.author} · #{review.date}

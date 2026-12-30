@@ -1,7 +1,24 @@
 doctype html
 html
   head
-    title= title
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title= title + ' | Loc8r'
+    link(rel='stylesheet', href='/bootstrap/css/bootstrap.min.css')
     link(rel='stylesheet', href='/stylesheets/style.css')
   body
-    block content
+    nav.navbar.navbar-default
+      .container
+        .navbar-header
+          a.navbar-brand(href='/') Loc8r
+        ul.nav.navbar-nav
+          li
+            a(href='/location') Locations
+          li
+            a(href='/location/review') Reviews
+          li
+            a(href='/about') About
+    main.container
+      block content
+      footer
+        hr
+        p.text-muted Loc8r &copy; 2026
