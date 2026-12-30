@@ -1,17 +1,5 @@
 extends layout
 
 block content
-  h1 Find your next local spot
-  p Loc8r helps you find nearby cafes and places to take a break, meet a friend, or get some work done.
-  p
-    a.btn.btn-primary(href='/location') Explore nearby locations
-  h2 Recommended nearby
-  .row
-    each place in locations
-      .col-sm-6
-        h3
-          a(href='/location/' + place.id)= place.name
-        p #{place.address} · #{place.distance}
-        p= place.description
-        p
-          a(href='/location/' + place.id + '/review') Read reviews
+  h1= title
+  p Welcome to #{title}

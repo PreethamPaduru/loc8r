@@ -2,23 +2,18 @@ doctype html
 html
   head
     meta(name='viewport', content='width=device-width, initial-scale=1.0')
-    title= title + ' | Loc8r'
-    link(rel='stylesheet', href='/bootstrap/css/bootstrap.min.css')
+    title= title
     link(rel='stylesheet', href='/stylesheets/style.css')
   body
-    nav.navbar.navbar-default
-      .container
-        .navbar-header
-          a.navbar-brand(href='/') Loc8r
-        ul.nav.navbar-nav
-          li
-            a(href='/location') Locations
-          li
-            a(href='/location/review') Reviews
-          li
-            a(href='/about') About
-    main.container
+    .container
       block content
       footer
-        hr
-        p.text-muted Loc8r &copy; 2026
+        small &copy; anurag.edu copy rights 2023
+      nav.page-links(aria-label='Page navigation')
+        a(href='/') Welcome
+        |  · 
+        a(href='/location') Location
+        |  · 
+        a(href='/location/review') Review
+        |  · 
+        a(href='/about') About

@@ -1,11 +1,37 @@
 body {
-  padding-bottom: 24px;
+  margin: 0;
+  background: #138b91;
+  color: #fff;
+  font-family: Arial, sans-serif;
 }
 
-main section {
-  margin-bottom: 24px;
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 18px 24px;
 }
 
-footer {
-  margin-top: 32px;
+h1 {
+  margin: 0 0 8px;
+  font-family: Georgia, serif;
+  font-size: 26px;
+  font-style: italic;
+}
+
+p,
+footer,
+.page-links {
+  font-size: 11px;
+}
+
+p {
+  margin: 0 0 8px;
+}
+
+.page-links {
+  margin-top: 12px;
+}
+
+a {
+  color: #e8ffff;
 }
